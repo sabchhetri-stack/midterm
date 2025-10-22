@@ -1,0 +1,54 @@
+h1 {
+  color: red;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+:root {
+  --content-bg: #222428;
+  --panel-bg: #2c2f33;
+  --accent: $primary;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #f8f9fa;
+}
+
+.light-gray-header {
+  background: #5a5757;
+  color: #fff;
+}
+
+.main-area {
+  background: var(--content-bg);
+  color: #d0d6df;
+  padding: 24px;
+  border-radius: 4px;
+}
+
+.input-screen {
+  background: #23272a;
+  border-radius: 8px;
+  padding: 32px;
+  min-height: 120px;
+  color: #d9e0e6;
+  font-size: 28px;
+}
+
+.output-screen {
+  background: #372d00;
+  min-height: 120px;
+  border-radius: 4px;
+  color: #fff;
+  font-family: monospace;
+  padding: 12px;
+}
+
+.left-msg {
+  color: #8b8fb9;
+  line-height: 1.6;
+}
+
+/*# sourceMappingURL=styles.css.map */
